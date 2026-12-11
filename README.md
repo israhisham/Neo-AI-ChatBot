@@ -8,7 +8,7 @@ You talk to it, it thinks about what you said, answers out loud, and moves to ma
 
 It is based on an existing open idea that uses Google Gemini. We rebuilt it to run **fully offline on your own PC** with a local model through [Ollama](https://ollama.com), and rewrote a large part of both the Python and Arduino code.
 
-> Original idea: [Neo: an AI Desktop Assistant (Instructables)](https://www.instructables.com/Neo-an-AI-Desktop-Assistant/)![Uploading neo_img.jpeg…]()
+> Original idea: [Neo: an AI Desktop Assistant (Instructables)](https://www.instructables.com/Neo-an-AI-Desktop-Assistant/)
 
 
 ## How it works
