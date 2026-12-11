@@ -121,3 +121,6 @@ Tips if you want it faster:
 ## Built with
 
 Python, Arduino, Ollama, Whisper (faster-whisper), RealtimeSTT, openWakeWord, Piper
+
+## Download
+A ready-to-run zip with Piper and the voice model included is available on the [Releases page](https://github.com/israhisham/Neo-AI/releases).
