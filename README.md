@@ -6,7 +6,7 @@
 Neo is a voice controlled desk robot built as an IoT project.
 You talk to it, it thinks about what you said, answers out loud, and moves to match its mood (happy, sad, angry, confused and more).
 
-It is based on an existing open idea that uses Google Gemini. We rebuilt it to run **fully offline on your own PC** with a local model through [Ollama](https://ollama.com), and rewrote a large part of both the Python and Arduino code.
+It is based on an existing open idea that uses Google Gemini. I rebuilt it to run **fully offline on your own PC** with a local model through [Ollama](https://ollama.com), and rewrote a large part of both the Python and Arduino code.
 
 > Original idea: [Neo: an AI Desktop Assistant (Instructables)](https://www.instructables.com/Neo-an-AI-Desktop-Assistant/)
 
@@ -19,13 +19,13 @@ Microphone -> Wake word -> Speech-to-text -> Ollama (local LLM) -> Text-to-speec
                                                    +-> emotion tag -> Arduino -> servos / display
 ```
 
-1. **Wake word:** [openWakeWord](https://github.com/dscripka/openWakeWord) listens for the trigger phrase.
+1. **Wake word:** [openWakeWord](https://github.com/dscripka/openWakeWord) listens for the trigger phrase "Hey Neo".
 2. **Speech-to-text:** [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) with Whisper (`small.en`) turns your voice into text.
 3. **Brain:** [Ollama](https://ollama.com) runs `qwen2.5:3b` locally. Neo replies with one short sentence ending in an emotion tag such as `(happy)` or `(sad)`.
 4. **Voice:** [Piper](https://github.com/rhasspy/piper) turns the reply into speech (`en_US-ryan-high`).
 5. **Body:** the emotion tag is sent over serial to the Arduino, which plays the matching animation or movement.
 
-## What we changed from the original
+## What changed from the original
 
 - Replaced Gemini with a local Ollama model, so there is no API key, no internet needed and no cost per message
 - Rewrote the Python code: wake word handling, timing logs, Piper integration and serial communication
