@@ -1,0 +1,5 @@
+google-generativeai
+pyserial
+pyaudio
+sounddevice
+soundfile
